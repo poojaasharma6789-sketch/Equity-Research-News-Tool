@@ -1,0 +1,7 @@
+# Copy this file to .env and put your own keys. Never share or commit .env.
+GROQ_API_KEY=your-groq-api-key
+NEWS_API_KEY=your-newsapi-key
+GROQ_MODEL=openai/gpt-oss-120b
+
+# Login: name:password, comma separated for several users. Empty = no login.
+APP_USERS=

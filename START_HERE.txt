@@ -1,0 +1,5 @@
+START HERE
+1) Read README_HINDI.md.
+2) Windows: double-click RUN_WINDOWS.bat (Mac/Linux: ./RUN_MAC_LINUX.sh).
+3) Put your own Groq and NewsAPI keys in .env when asked.
+The ZIP contains no API keys.
